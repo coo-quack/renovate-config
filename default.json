@@ -10,7 +10,7 @@
   "rangeStrategy": "pin",
   "lockFileMaintenance": {
     "enabled": true,
-    "automerge": true
+    "automerge": false
   },
   "packageRules": [
     {
@@ -31,10 +31,9 @@
       "dependencyDashboardApproval": true
     },
     {
-      "description": "Automerge everything once CI passes. Required checks are the gate; a release that breaks a repo turns them red and the merge stops there.",
+      "description": "Automerge suspended (2026-12-07) while the HashiCorp CI credential theft (release/signing keys, Terraform Registry sync token stolen on Dec 5) remains unresolved: every Renovate PR now waits for a human merge. Restore the previous behavior once HashiCorp confirms the keys are rotated. Previous rule: automerge all update types once CI passes (automergeType pr, minimumReleaseAge 1 day).",
       "matchUpdateTypes": ["major", "minor", "patch", "pin", "digest"],
-      "automerge": true,
-      "automergeType": "pr",
+      "automerge": false,
       "minimumReleaseAge": "1 day"
     },
     {
