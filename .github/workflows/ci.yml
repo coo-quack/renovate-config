@@ -29,7 +29,7 @@ jobs:
       # (37.x on Node 26), and its validator stops with "File does not exist".
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: '24.23.0'
+          node-version: '24.24.0'
 
       # --no-global reads the file as a shared preset rather than as
       # self-hosted global configuration, which is what the other repos
